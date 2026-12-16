@@ -1,10 +1,5 @@
-<style>
+
   <h1 align="center">👋 Hi, I'm Santhosh</h1>
-  h1{
-    color: orange;
-    background-color: white;
-  }
-  </style>
 <br><br>Hello! I'm Santhosh, a Computer Science and Engineering (CSE) student passionate about technology, programming, and innovation.<br><br>🤝 Looking to Collaborate On: Innovative projects, web development, and creative ideas.<br><br>💡 Looking for Help With: Programming concepts, problem-solving, and software development.<br><br>🌱 Currently Learning: HTML, CSS, Java, and modern web development technologies.<br><br>⚡ Fun Fact: I love exploring new technologies and turning creative ideas into real-world projects.<br><br>🎯 My Goal: To become a skilled software developer and continuously grow in the field of technology.
 
 
